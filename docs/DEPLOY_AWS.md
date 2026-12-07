@@ -40,8 +40,8 @@ echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 
 ## 4. Get the code and configure
 ```bash
-git clone https://github.com/Ruba9099/WhatsApp-AI-Support-Agent.git
-cd WhatsApp-AI-Support-Agent
+git clone https://github.com/YOUR_USERNAME/whatsapp-ai-support-agent.git
+cd whatsapp-ai-support-agent
 cp .env.example .env
 nano .env    # set strong passwords, ADMIN_API_KEY, LLM and WhatsApp values
 ```
